@@ -6,7 +6,6 @@
     <h2>ERPNext</h2>
     <div align="center">
         <p>Powerful, Intuitive and Open-Source ERP</p>
-        <p>Powerful, Intuitive and Open-Source ERP</p>
     </div>
 
 [![Learn on Frappe School](https://img.shields.io/badge/Frappe%20School-Learn%20ERPNext-blue?style=flat-square)](https://frappe.school)<br><br>
